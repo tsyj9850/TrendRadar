@@ -99,6 +99,40 @@ platforms:
     - id: "zhihu"
       name: "知乎"
       expected_domain: "zhihu.com"
+    - id: "tencent-hot"
+      name: "腾讯新闻"
+    - id: "cankaoxiaoxi"
+      name: "参考消息"
+    - id: "zaobao"
+      name: "联合早报"
+    - id: "sputniknewscn"
+      name: "卫星通讯社"
+    - id: "ithome"
+      name: "IT之家"
+    - id: "36kr-quick"
+      name: "36氪快讯"
+    - id: "hupu"
+      name: "虎扑"
+    - id: "douban"
+      name: "豆瓣"
+    - id: "coolapk"
+      name: "酷安"
+    - id: "github"
+      name: "GitHub Trending"
+    - id: "hackernews"
+      name: "Hacker News"
+    - id: "producthunt"
+      name: "Product Hunt"
+    - id: "v2ex"
+      name: "V2EX"
+    - id: "juejin"
+      name: "掘金"
+    - id: "gelonghui"
+      name: "格隆汇"
+    - id: "jin10"
+      name: "金十数据"
+    - id: "xueqiu"
+      name: "雪球"
 
 
 
@@ -203,7 +237,7 @@ report:
                                       # current = 当前榜单，按时推送当前在榜的匹配新闻（持续在榜的每次都出现）
                                       # incremental = 增量监控，只推送新增内容，零重复（没有新增时不推送）
 
-  display_mode: "keyword"             # 分组维度
+  display_mode: "platform"             # 分组维度
                                       # keyword = 按关键词分组显示
                                       # platform = 按平台/来源分组显示
 
